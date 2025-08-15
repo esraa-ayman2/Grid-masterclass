@@ -1,0 +1,250 @@
+.text-mint{
+  color: #27B9C2;
+}
+*{
+  max-width: 100%;
+}
+.w-80{
+  width: 80%;
+}
+.w-95{
+  width: 98%;
+}
+.letter-spacing{
+  letter-spacing: 2.8px;
+}
+.my-p{
+  max-width: 310px;
+}
+.minicaps {
+  position: absolute;
+  left: 30px;
+  top: 20px;
+  padding-right: 10px;
+  padding-left: 10px;
+  border-radius: 5px;
+  background-color: #fa684f;
+  font-size: 8px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.button {
+  margin-top: 30px;
+  padding: 14px 28px;
+  padding: 20px 30px;
+  border-radius: 50px;
+  background-color: #ffc80a;
+  color: #000;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.iphone p{
+  max-width: 250px;
+}
+.imac h3{
+  max-width: 200px;
+}
+div > a{
+  text-decoration: none;
+}
+.learn-more a{
+  color: #27B9C2;
+  text-decoration: underline;
+}
+.keyboard h3{
+  max-width: 200px;
+}
+.keyboard a{
+  color: #FCAF13;
+  letter-spacing: 2.6px;
+  font-size: 12px;
+}
+.games a{
+  color: #4FC5CC;
+  letter-spacing: 2.6px;
+  font-size: 13px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  /* grid-template-rows: 0.7fr 0.7fr 0.7fr 0.5fr; */
+  /* gap: 0px 0px; */
+  /* grid-auto-flow: row; */
+    grid-template-areas:
+    "learn-more learn-more"
+    "iphone iphone"
+    "keyboard games"
+    "imac imac"
+    "connect icloud" 
+    "experience icloud"
+    "popular popular"
+    "vision vision";
+  /* grid-template-areas:
+    "iphone iphone learn-more learn-more"
+    "keyboard imac imac icloud"
+    "games experience experience icloud"
+    "connect popular  vision  vision"; */
+}
+
+.iphone {
+  grid-area: iphone;
+}
+
+.learn-more {
+  grid-area: learn-more;
+  background-color: #F7F8F9;
+}
+.learn-more h1{
+  max-width: 400px;
+    font-family: Arvo, sans-serif;
+
+}
+.imac {
+  grid-area: imac;
+}
+
+.icloud {
+  background-color: #8F76BC;
+  grid-area: icloud;
+}
+
+.games {
+  grid-area: games;
+}
+
+.experience {
+  grid-area: experience;
+  background-color: #93B6B7;
+  background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+background-position: center;
+background-size: 80%;
+background-repeat: no-repeat;
+}
+
+.image-5 {
+  position: relative;
+  left: -12%;
+  bottom: 0%;
+}
+.keyboard {
+  grid-area: keyboard;
+  background-color: #F05638;
+}
+
+.connect {
+  grid-area: connect;
+  background-color: #38D5F4;
+  display: flex;
+  align-items: center;
+  
+}
+.connect img{
+  width: 40%;
+  padding: 20px;
+}
+.popular {
+  grid-area: popular;
+}
+
+.vision {
+  grid-area: vision;
+  background-color: #2C2C2C;
+}
+.icloud img{
+width: 373px;
+  height: 373px;
+  padding: 60px;
+
+}
+.icloud .img{
+  border-radius: 50%; 
+  background-color: #8166B0;
+}
+.caps {
+  font-family: Montserrat, sans-serif;
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 86%;
+}
+.text-block {
+  color: #ffffff;
+  position: absolute;
+  top: 15px;
+   left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 13px 1px 30px;
+  width: fit-content;
+  border-radius: 60px;
+  background-color: hsla(0, 0%, 100%, .08);
+  background-image: url("https://uploads-ssl.webflow.com/5bc242f45a5ed923b1704210/5bc2f42d5a5ed9663e707e7d_Shape.png");
+  background-position: 11px 50%;
+  background-size: 12px;
+  background-repeat: no-repeat;
+  font-size: 10px;
+  line-height: 23px;
+  font-weight: 700;
+  letter-spacing: 2.4px;}
+  .heading-2 {
+  font-family: Arvo, sans-serif;
+  color: #ffffff;
+}
+h2 {
+  font-size: 32px;
+  line-height: 36px;
+  margin-top: 20px;
+}
+h3 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-family: Arvo, sans-serif;
+  font-size: 22px !important;
+  line-height: 32px;
+  font-weight: 400;
+  color: #ffffff;
+}.heading-7 {
+  display: block;
+  max-width: 280px;
+  margin: auto;
+  padding-top: 60px;
+  padding-bottom: 21px;
+  color: #ffffff;
+}
+.max-h3{
+  max-width: 150px;
+}
+.connect .inner{
+  
+  width: 230px;
+  height: 230px;
+  background-color: #35CFED;
+}
+.minicaps._2 {
+  width: fit-content;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #7bc424;
+  color: #fff;
+}
+.heading-8 {
+  width: 70%;
+}
+.heading-9 {
+  width: 60%;
+}
